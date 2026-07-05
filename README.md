@@ -1,6 +1,9 @@
 ﻿**TITULO: Sistema de Alquiler de Películas - Sakila**
 
-**Estudiante:** Freddy Jiménez Institución: Universidad de las Fuerzas Armadas (ESPE) - Sede **Santo Domingo Proyecto:** Aplicación Distribuida para Gestión de Alquileres Base de Datos **Seleccionada:** Sakila
+**Estudiante:** Freddy Jiménez 
+**Institución:** Universidad de las Fuerzas Armadas (ESPE) - Sede 
+**Santo Domingo Proyecto:** Aplicación Distribuida para Gestión de Alquileres Base de Datos 
+**Seleccionada:** Sakila
 
 **DESCRIPCIÓN DE LA SOLUCIÓN** 
 
