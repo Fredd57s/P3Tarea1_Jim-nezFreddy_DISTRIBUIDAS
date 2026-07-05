@@ -1,0 +1,17 @@
+# Dependencias
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Variables de entorno (Seguridad)
+.env
+backend/.env
+frontend/.env
+
+# Producción / Construcción
+frontend/dist/
+
+# Archivos del sistema operativo o editores
+.DS_Store
+.vscode/
+.idea/

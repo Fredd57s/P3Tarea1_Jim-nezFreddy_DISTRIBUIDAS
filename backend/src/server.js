@@ -1,0 +1,9 @@
+require('dotenv').config();
+const app = require('./app');
+const logger = require('./logs/logger');
+
+const PORT = process.env.PORT || 3000;
+
+app.listen(PORT, () => {
+    logger.info('SERVER_STARTED', { port: PORT });
+});

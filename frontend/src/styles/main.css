@@ -1,0 +1,257 @@
+:root {
+    --bg-dark: #0A0C10;
+    --card-bg: #161925;
+    --gold: #E5B85C;
+    --text-light: #FFFFFF;
+    --text-muted: #A0A3AB;
+    --border-color: #232736;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-light);
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.title-serif {
+    font-family: "Playfair Display", Georgia, serif;
+}
+
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.login-content {
+    text-align: center;
+    max-width: 400px;
+    width: 100%;
+    padding: 20px;
+}
+.login-title {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+.login-subtitle {
+    color: var(--text-muted);
+    margin-bottom: 40px;
+}
+.google-btn-wrapper {
+    background-color: var(--card-bg);
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    display: flex;
+    justify-content: center;
+}
+.error-text {
+    color: #ff6b6b;
+    margin-top: 20px;
+}
+
+.dashboard-container {
+    padding: 0 40px 40px 40px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--border-color);
+    margin-bottom: 30px;
+}
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logo-icon {
+    width: 30px;
+    height: 30px;
+    background-color: var(--gold);
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--bg-dark);
+    font-weight: bold;
+}
+.logo-text {
+    margin: 0;
+    font-size: 24px;
+}
+.user-section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.user-info {
+    color: var(--text-muted);
+    font-size: 14px;
+}
+.text-gold {
+    color: var(--gold);
+}
+.btn-logout {
+    background: transparent;
+    color: var(--text-muted);
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.alert {
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border: 1px solid;
+}
+.alert-success {
+    background-color: rgba(40, 167, 69, 0.1);
+    color: #28a745;
+    border-color: #28a745;
+}
+.alert-error {
+    background-color: rgba(220, 53, 69, 0.1);
+    color: #dc3545;
+    border-color: #dc3545;
+}
+
+.panel {
+    background-color: var(--card-bg);
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+.admin-panel {
+    border: 1px solid var(--gold);
+}
+.client-panel {
+    border: 1px solid var(--border-color);
+    margin-bottom: 40px;
+}
+.panel-title {
+    margin: 0 0 15px 0;
+}
+.input-admin {
+    padding: 10px 15px;
+    margin-right: 15px;
+    width: 250px;
+    background-color: var(--bg-dark);
+    color: var(--text-light);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+}
+.btn-process {
+    padding: 10px 20px;
+    background-color: var(--gold);
+    color: var(--bg-dark);
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.accordion-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+.accordion-title {
+    margin: 0;
+    color: var(--gold);
+}
+.rentals-list-container {
+    margin-top: 20px;
+    border-top: 1px solid var(--border-color);
+    padding-top: 15px;
+}
+.rental-item {
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border-color);
+    color: var(--text-light);
+}
+.rental-id {
+    color: var(--gold);
+    font-weight: bold;
+    margin-right: 10px;
+}
+.rental-date {
+    font-size: 12px;
+    color: var(--text-muted);
+    float: right;
+}
+
+.catalog-header {
+    margin-bottom: 30px;
+}
+.catalog-subtitle {
+    color: var(--gold);
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin: 0 0 5px 0;
+}
+.catalog-title {
+    font-size: 3rem;
+    margin: 0;
+    font-weight: normal;
+}
+.movies-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+}
+.movie-card {
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border: 1px solid var(--border-color);
+}
+.badge {
+    background-color: var(--gold);
+    color: var(--bg-dark);
+    font-size: 10px;
+    font-weight: bold;
+    padding: 3px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+}
+.movie-title {
+    font-size: 20px;
+    margin: 15px 0;
+    color: var(--text-light);
+}
+.movie-desc {
+    color: var(--text-muted);
+    font-size: 13px;
+    line-height: 1.5;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+.btn-rent {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background-color: transparent;
+    color: var(--gold);
+    border: 1px solid var(--gold);
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+.btn-rent:hover {
+    background-color: var(--gold);
+    color: var(--bg-dark);
+}
